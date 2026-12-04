@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="sr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="PulseFest - Trodnevni muzicki festival na Kalemegdanu!">
+        <meta name="keywords" content="PulseFest, festival, Kalemegdan, ulaznice, izvodjaci">
+        <meta name="author" content="Nikola Djordjevic">
+        <title>PulseFest | Muzički Festival na Kalemegdanu</title>
+        <link rel="icon" type="image/png" href="img/logo.png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="alternate" type="application/rss+xml" title="PulseFest RSS" href="rss.xml">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark sticky-top meni">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="img/logo.png" alt="PulseFest Logo" width="64" height="64">
+                    <span class="logo-name">PULSEFEST</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#listaMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="listaMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#o-festivalu">O festivalu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#izvodjaci">Izvođači</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#ulaznice">Ulaznice</a></li>
+                        <li class="nav-item"><a class="nav-link" href="autor.html">Autor</a></li>
+                       <li class="nav-item"><a class="nav-link" href="pulsefest.zip" download>ZIP</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <header id="pocetna" class="hero d-flex align-items-center text-center">
+            <div class="container">
+                
+                <h1 class="display-4 fw-bold text-uppercase mb-3">TRI NOĆI NEZABORAVNOG i NEPREKIDNOG PROGRAMA</h1>
+                <p class="lead mb-2  mx-auto opis-hero">PREDOVOĐENOG POZNATIM IZVODJACIMA</p>
+                <a href="#izvodjaci" class="btn btn-lg btn-outline-light me-2 mt-4">LISTA IZVOĐAČA</a>
+                <a href="#ulaznice" class="btn btn-lg btn-outline-light mt-4">REZERVIŠI MESTO</a>
+
+                <div id="odbrojavanje" class="d-flex justify-content-center gap-3 mt-5">
+            <div class="kartica-izvodjac px-3 py-2">
+                <span id="dani" class="h3 fw-bold d-block mb-0">00</span>
+                <small class="text-secondary">DANA</small>
+            </div>
+            <div class="kartica-izvodjac px-3 py-2">
+                <span id="sati" class="h3 fw-bold d-block mb-0">00</span>
+                <small class="text-secondary">SATI</small>
+            </div>
+            <div class="kartica-izvodjac px-3 py-2">
+                <span id="minuti" class="h3 fw-bold d-block mb-0">00</span>
+                <small class="text-secondary">MINUTA</small>
+            </div>
+            <div class="kartica-izvodjac px-3 py-2">
+                <span id="sekunde" class="h3 fw-bold d-block mb-0">00</span>
+                <small class="text-secondary">SEKUNDI</small>
+            </div>
+        </div>
+            </div>
+        </header>
+        <section id="o-festivalu" class=" py-5 text-center linija">
+            <div class="container">
+                <h2 class="fw-bold mb-5">O FESTIVALU</h2>
+                <p class="mx-auto opis-hero mb-4">PulseFest 2027 je trodnevni muzički festival koji svakog jula okuplja ljubitelje elektronske, rok, pop i rep muzike na zidinama tvrdjave Kalemegdan u Beogradu. Ideja festivala je da na jednom mestu spoji energiju velikih svetskih koncerata i autentičan ambijent koji ce pod otvorenim nebom naseg prelepog grada biti uzitak za apsolutno svakog posetioca naseg festivala.</p>
+                 <p class="mx-auto opis-hero mb-4">Od 10. do 12. jula posetioce očekuju večernji nastupi pažljivo odabranih izvođača na tri odvojene bine — Main Stage, Arena i Pulse Zone. Pored vrhunskog zvuka i specijalnih svetlosnih efekata, u okviru festivalske zone nalaze se i mesta za odmor, osveženje i druženje pre i između koncerata.</p>
+                  <p class="mx-auto opis-hero ">Kapije festivala se otvaraju svakog dana tačno u 18:00 časova, dok glavni program traje sve do ranih jutarnjih sati. Izaberi dan koji ti najviše odgovara, istraži listu izvođača u nastavku i obezbedi svoju ulaznicu na vreme. VIDIMO SE!</p>
+            </div>
+        </section>
+        <section id="izvodjaci" class="py-5 text-center linija">
+            <div class="container">
+                <h2 class="fw-bold mb-5">IZVOĐAČI</h2>
+                <div id="filter-dani" class="d-flex flex-wrap justify-content-center gap-3 mb-5">
+                    <button type="button" class="btn fw-bold" onclick="prikaziIzvodjace('svi')">SVI DANI</button>
+                    <button type="button" class="btn fw-bold" onclick="prikaziIzvodjace('Petak')">PETAK</button>
+                    <button type="button" class="btn fw-bold" onclick="prikaziIzvodjace('Subota')">SUBOTA</button>
+                    <button type="button" class="btn fw-bold" onclick="prikaziIzvodjace('Nedelja')">NEDELJA</button>
+                </div>
+                <div class="row g-4" id="lista-izvodjaca"></div>
+            </div>
+        </section>
+        <section id="ulaznice" class="py-5  linija">
+            <div class="container">
+                <h2 class="fw-bold mb-5 text-center">ULAZNICE</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6">
+                        <form id="ulaznice-forma" class="kartica-izvodjac p-4" onsubmit="proveri(event)">
+                            <div class="mb-3">
+                                <label for="ime" class="form-label">IME I PREZIME</label>
+                                <input type="text" id="ime" class="form-control bg-dark text-light " placeholder="Petar Petrovic">
+                                <div id="greska-ime" class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">EMAIL</label>
+                                <input type="text" id="email" class="form-control bg-dark text-light" placeholder="nesto@gmail.com">
+                                 <div id="greska-email" class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="tip" class="form-label">TIP ULAZNICE</label>
+                                <select id="tip" class="form-control bg-dark text-light mb-5">
+                                    <option value="">Izaberite ulaznicu</option>
+                                    <option value="Jednodnevna">Jednodnevna (3.500 RSD)</option>
+                                    <option value="Trodnevna">Trodnevna (8.000 RSD)</option>
+                                    <option value="VIP">VIP Trodnevna (15.000 RSD)</option>
+                                </select>
+                                 <div id="greska-tip" class="invalid-feedback"></div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-check-label d-block">NAČIN PREUZIMANJA KARTE</label>
+                                <div class="form-check">
+                                    <input type="radio" id="emailKarta" name="preuzimanje"  value="Email">
+                                    <label for="emailKarta" class="form-label">Na email</label>
+                                </div>
+                            <div class="form-check">
+                                <input type="radio" id="ulazKarta" name="preuzimanje"  value="Ulaz">
+                                <label for="ulazKarta" class="form-label">Na ulazu</label>
+                            </div>
+                            <div id="greska-preuzimanje" class="text-danger"></div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="checkbox" id="uslov">
+                                <label for="uslov" class="form-label">Prihvatam sve uslove.</label>
+                                 <div id="greska-uslov" class="invalid-feedback"></div>
+                            </div>
+                            <button type="submit" class="btn w-100 fw-bold mt-3 d-block mx-auto">REZERVIŠI</button>
+                            <p id="poruka" class="mt-3 mb-0 text-center fw-bold"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="py-4 text-secondary">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-md-4 text-md-start">
+                    <h5 class="text-light fw-bold">Pratite nas</h5>
+                    <ul class="list-unstyled  ">
+                        <li><a href="https://www.instagram.com" target="_blank" class="text-secondary text-decoration-none">Instagram</a></li>
+                        <li><a href="https://www.facebook.com" target="_blank" class="text-secondary text-decoration-none">Facebook</a></li>
+                        <li><a href="https://www.youtube.com" target="_blank" class="text-secondary text-decoration-none">YouTube</a></li>
+                        <li><a href="dokumentacija.pdf" class="text-secondary text-decoration-none ">Dokumentacija</a></li>
+                        <li><a href="sitemap.xml" class="text-secondary text-decoration-none">Sitemap</a></li>
+                        <li><a href="rss.xml" class="text-secondary text-decoration-none">RSS</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4  text-md-center">
+                    <h5 class="text-light fw-bold">Linkovi</h5>
+                    <ul class="list-unstyled  mb-0">
+                        <li><a href="#pocetna" class="text-secondary text-decoration-none">Početna</a></li>
+                        <li><a href="#o-festivalu" class="text-secondary text-decoration-none">O festivalu</a></li>
+                        <li><a href="#izvodjaci" class="text-secondary text-decoration-none">Izvođači</a></li>
+                        <li><a href="#ulaznice" class="text-secondary text-decoration-none">Ulaznice</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <h5 class="text-light fw-bold">Kontakt</h5>
+                    <p class="small mb-1">📍 Kalemegdan, Beograd</p>
+                    <p class="small mb-1">📞 +381 11 123 4567</p>
+                    <p class="small mb-0">✉️ info@pulsefest.rs</p>
+                </div>
+            </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>

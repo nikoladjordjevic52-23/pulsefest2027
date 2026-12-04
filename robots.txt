@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lovely-liger-f54a67.netlify.app//sitemap.xml
