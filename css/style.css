@@ -1,0 +1,67 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0b0e;
+    color: #f3f4f6;
+}
+
+.logo-name{
+    color: #a855f7 ;
+    
+}
+.meni {
+    background-color: #070709;
+    border-bottom: 2px solid #a855f7;
+    
+}
+a{
+    text-decoration: none;
+}
+.meni .nav-link{
+    color: #9333ea;
+
+}
+
+.meni .nav-link:hover{
+    color: #7e22ce;
+}
+.hero{
+    min-height: 86.5vh;
+    background: linear-gradient(rgba(11, 11, 14, 0.55), rgba(11, 11, 14, 0.95)),url(../img/main.jpg)center/cover no-repeat;
+    border-bottom: 2px solid #a855f7;
+}
+.opis-hero{
+    max-width: 650px;
+}
+
+.linija{
+    border-bottom: 2px solid #a855f7;
+}
+.kartica-izvodjac {
+    background-color: #13131a;
+    border: 1px solid #2e1065;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    
+}
+.slika-izvodjac {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+.btn{
+    background-color: #9333ea;
+    color: #ffffff;
+    border: none;
+}
+.btn:hover{
+    background-color: #7e22ce;
+    color: #ffffff;
+}
+input::placeholder {
+    color: #a1a1aa !important;
+    opacity: 1;
+}
